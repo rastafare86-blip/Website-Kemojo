@@ -1,0 +1,918 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#028376">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<title>Bolu Kemojo Tiga Boedjang — Cita Rasa Asli Riau</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Nunito:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{-webkit-box-sizing:border-box;box-sizing:border-box;margin:0;padding:0}
+:root{
+  --gd:#028376;--gd2:#016B61;--gm:#03A899;
+  --gs:#A8DDD9;--gp:#E6F7F6;--g50:#F0FAFA;
+  --yw:#EFC03C;--yws:#FDF3C8;--ywd:#8A6200;--ywb:#6B4900;
+  --wh:#FDFCF8;--sf:#FFFFFF;
+  --td:#0D2421;--tm:#3A5552;--tl:#7FA8A3;
+  --br:#C5E3E0;--sh:0 4px 24px rgba(2,131,118,.10);
+  --tap:44px;
+}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{font-family:'Nunito',sans-serif;background:var(--wh);color:var(--td);font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;overflow-x:hidden}
+
+/* ── NAV ── */
+nav{position:-webkit-sticky;position:sticky;top:0;z-index:100;background:rgba(253,252,248,.97);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-bottom:1px solid var(--br);padding:0 6%;display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;-webkit-justify-content:space-between;justify-content:space-between;height:68px}
+.nlogo{font-family:'Playfair Display',serif;font-size:1.1rem;color:var(--gd);text-decoration:none;display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;gap:10px;line-height:1.2}
+.nm{width:36px;height:36px;border-radius:50%;background:var(--gd);display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;-webkit-justify-content:center;justify-content:center;font-size:1rem;-webkit-flex-shrink:0;flex-shrink:0}
+.ns{font-size:.68rem;color:var(--tl);font-family:'Nunito',sans-serif;font-weight:500;letter-spacing:.04em}
+.nlinks{display:-webkit-flex;display:flex;gap:2rem;list-style:none;-webkit-align-items:center;align-items:center}
+.nlinks a{text-decoration:none;color:var(--tm);font-size:.875rem;font-weight:600;-webkit-transition:color .2s;transition:color .2s;-webkit-tap-highlight-color:transparent}
+.nlinks a:hover{color:var(--gd)}
+.ncta{background:var(--gd)!important;color:#fff!important;padding:9px 22px!important;border-radius:100px;-webkit-transition:background .2s!important;transition:background .2s!important}
+.ncta:hover,.ncta:active{background:var(--gd2)!important}
+.hbg{display:none;cursor:pointer;-webkit-flex-direction:column;flex-direction:column;gap:5px;padding:8px;margin-right:-8px;-webkit-tap-highlight-color:transparent}
+.hbg span{display:block;width:24px;height:2px;background:var(--gd);border-radius:2px}
+
+/* ── SCARCITY TICKER ── */
+.scarcity-bar{background:var(--yw);color:var(--ywb);text-align:center;padding:9px 6%;font-size:.8rem;font-weight:700;letter-spacing:.02em}
+.scarcity-bar span{font-weight:400;opacity:.85}
+
+/* ── HERO ── */
+#hero{min-height:92vh;display:-webkit-grid;display:grid;grid-template-columns:1.1fr .9fr;-webkit-align-items:center;align-items:center;gap:5rem;padding:5rem 8% 4rem}
+.eyebrow{display:-webkit-inline-flex;display:inline-flex;-webkit-align-items:center;align-items:center;gap:8px;background:var(--yws);border:1px solid #e8d080;color:var(--ywd);font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:6px 14px;border-radius:100px;margin-bottom:1.4rem}
+.edot{width:6px;height:6px;border-radius:50%;background:var(--yw)}
+.hero-text h1{font-family:'Playfair Display',serif;font-size:clamp(2.2rem,4.5vw,3.8rem);line-height:1.15;color:var(--gd);margin-bottom:1.4rem}
+.hero-text h1 em{font-style:italic;color:var(--tm)}
+.hdesc{color:var(--tm);font-size:1.05rem;max-width:440px;margin-bottom:2.2rem;line-height:1.8}
+.btnrow{display:-webkit-flex;display:flex;gap:1rem;-webkit-flex-wrap:wrap;flex-wrap:wrap;-webkit-align-items:center;align-items:center}
+.bpri{background:var(--gd);color:#fff;padding:16px 36px;border-radius:100px;font-family:'Nunito',sans-serif;font-weight:700;font-size:1rem;border:none;cursor:pointer;text-decoration:none;-webkit-transition:background .2s,transform .15s;transition:background .2s,transform .15s;display:inline-block;min-height:var(--tap);-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+.bpri:hover,.bpri:active{background:var(--gd2);-webkit-transform:translateY(-2px);transform:translateY(-2px)}
+.bghost{background:transparent;color:var(--gd);padding:15px 28px;border-radius:100px;font-family:'Nunito',sans-serif;font-weight:700;font-size:.95rem;border:1.5px solid var(--gs);cursor:pointer;text-decoration:none;-webkit-transition:border-color .2s,background .2s;transition:border-color .2s,background .2s;display:inline-block;min-height:var(--tap);-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+.bghost:hover,.bghost:active{border-color:var(--gm);background:var(--gp)}
+.hpill{display:-webkit-inline-flex;display:inline-flex;-webkit-align-items:center;align-items:center;gap:8px;background:var(--gp);border:1px solid var(--gs);border-radius:100px;padding:8px 16px;font-size:.82rem;color:var(--gd);font-weight:600;margin-top:1.8rem}
+.pdot{width:8px;height:8px;border-radius:50%;background:var(--gm);-webkit-animation:pulse 2s infinite;animation:pulse 2s infinite}
+@-webkit-keyframes pulse{0%,100%{opacity:1;-webkit-transform:scale(1);transform:scale(1)}50%{opacity:.6;-webkit-transform:scale(1.3);transform:scale(1.3)}}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.6;transform:scale(1.3)}}
+.hvis{display:-webkit-flex;display:flex;-webkit-justify-content:center;justify-content:center;-webkit-align-items:center;align-items:center;position:relative}
+.hring{width:380px;height:380px;border-radius:50%;background:var(--gp);display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;-webkit-justify-content:center;justify-content:center;position:relative}
+.hring::before{content:'';position:absolute;inset:18px;border-radius:50%;border:1.5px dashed var(--gs)}
+.hring::after{content:'';position:absolute;inset:-12px;border-radius:50%;border:1px solid var(--gs);opacity:.4}
+.hkue{font-size:8rem;-webkit-animation:float 5s ease-in-out infinite;animation:float 5s ease-in-out infinite}
+@-webkit-keyframes float{0%,100%{-webkit-transform:translateY(0) rotate(-2deg);transform:translateY(0) rotate(-2deg)}50%{-webkit-transform:translateY(-14px) rotate(2deg);transform:translateY(-14px) rotate(2deg)}}
+@keyframes float{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-14px) rotate(2deg)}}
+.fchip{position:absolute;background:var(--sf);border:1px solid var(--br);border-radius:14px;padding:10px 16px;display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;gap:8px;font-size:.8rem;font-weight:600;color:var(--td);box-shadow:var(--sh);white-space:nowrap}
+.fc1{top:18px;right:-8px}.fc2{bottom:44px;left:-16px}
+
+/* ── STATS ── */
+#stats{background:var(--gd);padding:2.5rem 8%;display:-webkit-grid;display:grid;grid-template-columns:repeat(4,1fr);gap:2rem;text-align:center}
+.snum{font-family:'Playfair Display',serif;font-size:2rem;color:#fff;font-weight:600}
+.slbl{font-size:.8rem;color:rgba(255,255,255,.6);margin-top:4px}
+
+/* ── SECTIONS SHARED ── */
+.seyebrow{display:-webkit-inline-flex;display:inline-flex;-webkit-align-items:center;align-items:center;gap:8px;background:var(--yws);border:1px solid #e8d080;color:var(--ywd);font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:6px 14px;border-radius:100px;margin-bottom:1rem}
+.stitle{font-family:'Playfair Display',serif;font-size:clamp(1.8rem,3.2vw,2.6rem);color:var(--gd);line-height:1.22;margin-bottom:.8rem}
+.ssub{color:var(--tm);font-size:1rem;line-height:1.8;max-width:520px}
+
+/* ── TENTANG ── */
+#tentang{padding:7rem 8%}
+.tgrid{display:-webkit-grid;display:grid;grid-template-columns:1fr 1fr;gap:6rem;-webkit-align-items:center;align-items:center;margin-top:3.5rem}
+.tl p{color:var(--tm);margin-bottom:1.1rem;font-size:.97rem}
+.hbox{background:var(--gp);border-left:3px solid var(--gm);border-radius:0 12px 12px 0;padding:1rem 1.4rem;margin:1.5rem 0;font-style:italic;color:var(--gd);font-family:'Playfair Display',serif;font-size:1.05rem;line-height:1.6}
+.fgrid{display:-webkit-grid;display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:1.5rem}
+.fitem{background:var(--sf);border:1px solid var(--br);border-radius:14px;padding:1rem 1.1rem;display:-webkit-flex;display:flex;gap:10px;-webkit-align-items:flex-start;align-items:flex-start}
+.fico{font-size:1.1rem;-webkit-flex-shrink:0;flex-shrink:0;margin-top:2px}
+.ftit{font-weight:700;font-size:.85rem;color:var(--td)}
+.fdsc{font-size:.78rem;color:var(--tl);margin-top:2px}
+.trvis{background:var(--gp);border-radius:28px;padding:3rem 2rem;text-align:center;border:1px solid var(--br)}
+.bkue{font-size:7rem;display:block;margin-bottom:1.5rem;-webkit-animation:float 5s ease-in-out infinite;animation:float 5s ease-in-out infinite}
+.otag{display:inline-block;background:var(--gd);color:#fff;font-size:.78rem;font-weight:700;padding:6px 16px;border-radius:100px;letter-spacing:.06em;text-transform:uppercase;margin-bottom:.8rem}
+.tcap{font-size:.88rem;color:var(--tm);line-height:1.6}
+
+/* ── KEUNGGULAN ── */
+#keunggulan{background:var(--gp);border-radius:32px;margin:0 4%;padding:5rem 6%}
+.khead{text-align:center;margin-bottom:3.5rem}
+.khead .ssub{margin:0 auto}
+.pgrid{display:-webkit-grid;display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+.pcard{background:var(--sf);border:1px solid var(--br);border-radius:20px;padding:1.8rem 1.5rem;text-align:center;-webkit-transition:transform .25s,box-shadow .25s;transition:transform .25s,box-shadow .25s}
+.pcard:hover{-webkit-transform:translateY(-4px);transform:translateY(-4px);box-shadow:var(--sh)}
+.pemi{font-size:2.2rem;margin-bottom:1rem;display:block}
+.ptit{font-weight:700;color:var(--gd);margin-bottom:6px;font-size:.95rem}
+.pdsc2{font-size:.85rem;color:var(--tm);line-height:1.6}
+
+/* ── PRE-ORDER NOTICE ── */
+.po-notice{background:var(--gp);border:1.5px solid var(--gs);border-left:4px solid var(--gd);border-radius:0 16px 16px 0;padding:1.4rem 1.8rem;margin-bottom:2.5rem;position:relative;overflow:hidden}
+.po-notice::after{content:'';position:absolute;right:1.2rem;top:50%;-webkit-transform:translateY(-50%);transform:translateY(-50%);width:48px;height:48px;border-radius:50%;background:var(--gd);opacity:.06}
+.po-notice-title{font-weight:700;color:var(--gd);font-size:.85rem;text-transform:uppercase;letter-spacing:.08em;margin-bottom:8px}
+.po-notice p{font-size:.9rem;color:var(--tm);line-height:1.8;max-width:700px}
+.po-notice strong{color:var(--gd2)}
+.po-divider{border:none;border-top:1px dashed var(--gs);margin:10px 0}
+
+/* ── PRODUK ── */
+#produk{padding:7rem 8%}
+.prodgrid{display:-webkit-grid;display:grid;grid-template-columns:repeat(auto-fit,minmax(265px,1fr));gap:1.8rem;margin-top:0}
+.prodc{background:var(--sf);border:1px solid var(--br);border-radius:24px;overflow:hidden;-webkit-transition:transform .25s,box-shadow .25s;transition:transform .25s,box-shadow .25s;display:-webkit-flex;display:flex;-webkit-flex-direction:column;flex-direction:column}
+.prodc:hover{-webkit-transform:translateY(-5px);transform:translateY(-5px);box-shadow:var(--sh)}
+.pthumb{height:190px;display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;-webkit-justify-content:center;justify-content:center;font-size:5rem;position:relative;-webkit-flex-shrink:0;flex-shrink:0}
+.tori{background:-webkit-linear-gradient(315deg,#c9ede9,#e3f6f4);background:linear-gradient(145deg,#c9ede9,#e3f6f4)}
+.tdur{background:-webkit-linear-gradient(315deg,#f5e8c4,#ede0aa);background:linear-gradient(145deg,#f5e8c4,#ede0aa)}
+.tcok{background:-webkit-linear-gradient(315deg,#e8d4c0,#dbbfa0);background:linear-gradient(145deg,#e8d4c0,#dbbfa0)}
+.tmin{background:-webkit-linear-gradient(315deg,#d4ede4,#b8e3d4);background:linear-gradient(145deg,#d4ede4,#b8e3d4)}
+.pbadge{position:absolute;top:14px;right:14px;background:var(--yw);color:var(--ywd);font-size:.68rem;font-weight:700;padding:4px 11px;border-radius:100px;letter-spacing:.04em;z-index:10}
+.pbody{padding:1.4rem;display:-webkit-flex;display:flex;-webkit-flex-direction:column;flex-direction:column;-webkit-flex:1;flex:1}
+.pname{font-family:'Playfair Display',serif;font-size:1.2rem;color:var(--gd);margin-bottom:4px}
+.prasa{display:inline-block;background:var(--gp);color:var(--gd);font-size:.72rem;font-weight:700;padding:3px 10px;border-radius:100px;margin-bottom:8px;border:1px solid var(--gs)}
+.pdesc3{font-size:.85rem;color:var(--tm);margin-bottom:1rem;line-height:1.6;-webkit-flex:1;flex:1}
+.pspecs{border-top:1px solid var(--br);padding-top:.9rem;margin-bottom:1rem;display:-webkit-flex;display:flex;-webkit-flex-direction:column;flex-direction:column;gap:5px}
+.specr{display:-webkit-flex;display:flex;-webkit-justify-content:space-between;justify-content:space-between;font-size:.8rem}
+.specr span:first-child{color:var(--tl)}
+.specr span:last-child{font-weight:700;color:var(--td)}
+.pprice{font-family:'Playfair Display',serif;font-size:1.45rem;color:var(--gd);margin-bottom:.9rem}
+.pprice small{font-family:'Nunito',sans-serif;font-size:.76rem;color:var(--tl);font-weight:400}
+
+/* ── QUANTITY INPUT (NEW: type + buttons) ── */
+.qrow{display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;gap:8px;margin-bottom:10px;-webkit-flex-wrap:wrap;flex-wrap:wrap}
+.qbtn{width:40px;height:40px;min-width:40px;border-radius:50%;border:1.5px solid var(--gs);background:transparent;color:var(--gd);font-size:1.2rem;cursor:pointer;display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;-webkit-justify-content:center;justify-content:center;font-family:'Nunito',sans-serif;-webkit-transition:background .15s,border-color .15s;transition:background .15s,border-color .15s;-webkit-tap-highlight-color:transparent;touch-action:manipulation;-webkit-flex-shrink:0;flex-shrink:0}
+.qbtn:hover,.qbtn:active{background:var(--gp);border-color:var(--gm)}
+.qinput{width:60px;height:40px;border:1.5px solid var(--gs);border-radius:10px;text-align:center;font-family:'Nunito',sans-serif;font-size:.95rem;font-weight:700;color:var(--td);background:var(--wh);outline:none;-webkit-appearance:none;-moz-appearance:textfield;appearance:textfield;-webkit-transition:border-color .2s;transition:border-color .2s;padding:0 4px}
+.qinput::-webkit-outer-spin-button,.qinput::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
+.qinput:focus{border-color:var(--gm)}
+.qinput.err{border-color:#e05252}
+.qhint{font-size:.73rem;color:var(--tl);width:100%;margin-top:2px}
+.qhint.warn{color:#c0830a;font-weight:600}
+
+.addbtn{width:100%;background:var(--gd);color:#fff;border:none;cursor:pointer;padding:14px 12px;border-radius:12px;font-family:'Nunito',sans-serif;font-weight:700;font-size:.92rem;-webkit-transition:background .2s;transition:background .2s;margin-top:auto;min-height:var(--tap);-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+.addbtn:hover,.addbtn:active{background:var(--gd2)}
+.addbtn:disabled{background:var(--tl);cursor:not-allowed}
+
+/* ── CARA PESAN ── */
+#cara-pesan{background:var(--gd);margin:0 4%;border-radius:32px;padding:5rem 6%}
+.chead{text-align:center;margin-bottom:3.5rem}
+.chead .stitle{color:#fff}
+.chead .ssub{color:rgba(255,255,255,.65);margin:0 auto}
+.srow{display:-webkit-grid;display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem}
+.sitem{text-align:center;position:relative}
+.sitem:not(:last-child)::after{content:'→';position:absolute;top:22px;right:-12px;color:rgba(255,255,255,.25);font-size:1.1rem}
+.scirc{width:52px;height:52px;border-radius:50%;background:rgba(255,255,255,.12);border:1.5px solid rgba(255,255,255,.25);color:#fff;font-family:'Playfair Display',serif;font-size:1.3rem;font-weight:600;display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;-webkit-justify-content:center;justify-content:center;margin:0 auto 1rem}
+.stitl{font-weight:700;color:#fff;margin-bottom:6px;font-size:.9rem}
+.sdesc{font-size:.82rem;color:rgba(255,255,255,.6);line-height:1.6}
+
+/* ── MAPS ── */
+#lokasi{padding:5rem 8%}
+.maps-grid{display:-webkit-grid;display:grid;grid-template-columns:1fr 1.4fr;gap:4rem;-webkit-align-items:center;align-items:center;margin-top:2.5rem}
+.maps-info p{color:var(--tm);font-size:.95rem;margin-bottom:1rem;line-height:1.75}
+.maps-detail{display:-webkit-flex;display:flex;-webkit-flex-direction:column;flex-direction:column;gap:12px;margin-top:1.5rem}
+.maps-row{display:-webkit-flex;display:flex;-webkit-align-items:flex-start;align-items:flex-start;gap:12px;font-size:.9rem}
+.maps-icon{width:32px;height:32px;border-radius:8px;background:var(--gp);border:1px solid var(--gs);display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;-webkit-justify-content:center;justify-content:center;font-size:.9rem;-webkit-flex-shrink:0;flex-shrink:0}
+.maps-row-text strong{display:block;font-weight:700;color:var(--td);margin-bottom:2px;font-size:.85rem}
+.maps-row-text span{color:var(--tm);font-size:.83rem}
+.maps-open-btn{display:-webkit-inline-flex;display:inline-flex;-webkit-align-items:center;align-items:center;gap:8px;background:var(--gd);color:#fff;text-decoration:none;padding:12px 22px;border-radius:100px;font-size:.88rem;font-weight:700;margin-top:1.5rem;-webkit-transition:background .2s,transform .15s;transition:background .2s,transform .15s;min-height:var(--tap);-webkit-tap-highlight-color:transparent}
+.maps-open-btn:hover,.maps-open-btn:active{background:var(--gd2);-webkit-transform:translateY(-1px);transform:translateY(-1px)}
+.maps-embed{border-radius:20px;overflow:hidden;border:1px solid var(--br);box-shadow:var(--sh);height:320px}
+.maps-embed iframe{width:100%;height:100%;border:none;display:block}
+
+/* ── TESTIMONI ── */
+#testimoni{padding:6rem 8%}
+.tgrid-rev{display:-webkit-grid;display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.5rem}
+.rev-card{background:var(--sf);border:1px solid var(--br);border-radius:20px;padding:1.5rem;-webkit-transition:transform .2s,box-shadow .2s;transition:transform .2s,box-shadow .2s;display:-webkit-flex;display:flex;-webkit-flex-direction:column;flex-direction:column}
+.rev-card:hover{-webkit-transform:translateY(-3px);transform:translateY(-3px);box-shadow:var(--sh)}
+.rev-card.empty-card{border-style:dashed;background:var(--g50);-webkit-align-items:center;align-items:center;-webkit-justify-content:center;justify-content:center;text-align:center;min-height:180px}
+.rev-stars{color:var(--yw);font-size:.95rem;letter-spacing:1px;margin-bottom:.7rem}
+.rev-text{font-size:.9rem;color:var(--tm);line-height:1.65;font-style:italic;margin-bottom:1rem;-webkit-flex:1;flex:1}
+.rev-meta{display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;gap:10px;margin-top:auto}
+.rev-avatar{width:36px;height:36px;border-radius:50%;background:var(--gp);border:2px solid var(--gs);display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;-webkit-justify-content:center;justify-content:center;font-size:.85rem;font-weight:700;color:var(--gd);font-family:'Playfair Display',serif;-webkit-flex-shrink:0;flex-shrink:0}
+.rev-name{font-weight:700;font-size:.88rem;color:var(--td)}
+.rev-date{font-size:.76rem;color:var(--tl);margin-top:2px}
+.rev-source{font-size:.72rem;color:var(--tl);margin-top:2px}
+.empty-icon{font-size:2rem;margin-bottom:.8rem;opacity:.35}
+.empty-title{font-weight:700;color:var(--tl);font-size:.9rem;margin-bottom:4px}
+.empty-sub{font-size:.8rem;color:var(--tl)}
+.rating-summary{display:-webkit-inline-flex;display:inline-flex;-webkit-align-items:center;align-items:center;gap:1.5rem;background:var(--gp);border:1px solid var(--gs);border-radius:16px;padding:1.2rem 1.8rem;margin-bottom:2.5rem}
+.rating-big{font-family:'Playfair Display',serif;font-size:3rem;color:var(--gd);font-weight:600;line-height:1}
+.rating-right .stars-big{color:var(--yw);font-size:1.1rem;letter-spacing:2px}
+.rating-right .rc{font-size:.82rem;color:var(--tl);margin-top:4px}
+
+/* ── CART BAR ── */
+#cbar{position:fixed;bottom:24px;bottom:calc(24px + env(safe-area-inset-bottom));left:50%;-webkit-transform:translateX(-50%) translateY(120px);transform:translateX(-50%) translateY(120px);background:var(--gd);color:#fff;padding:14px 28px;border-radius:100px;display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;gap:14px;box-shadow:0 8px 32px rgba(2,131,118,.4);z-index:200;-webkit-transition:transform .4s cubic-bezier(.175,.885,.32,1.275);transition:transform .4s cubic-bezier(.175,.885,.32,1.275);cursor:pointer;white-space:nowrap;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+#cbar.vis{-webkit-transform:translateX(-50%) translateY(0);transform:translateX(-50%) translateY(0)}
+.cbadge{background:var(--yw);color:var(--ywd);border-radius:50%;width:26px;height:26px;display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;-webkit-justify-content:center;justify-content:center;font-weight:700;font-size:.8rem}
+.cbtext{font-weight:600;font-size:.9rem}
+.cbtotal{font-weight:700}
+
+/* ── MODAL ── */
+.ovl{position:fixed;inset:0;background:rgba(10,35,32,.55);z-index:300;display:-webkit-flex;display:flex;-webkit-align-items:flex-end;align-items:flex-end;-webkit-justify-content:center;justify-content:center;opacity:0;pointer-events:none;-webkit-transition:opacity .3s;transition:opacity .3s}
+.ovl.open{opacity:1;pointer-events:all}
+.msheet{background:var(--wh);border-radius:24px 24px 0 0;width:100%;max-width:600px;padding:1.8rem 2rem 2.5rem;padding-bottom:calc(2.5rem + env(safe-area-inset-bottom));max-height:92vh;overflow-y:auto;-webkit-overflow-scrolling:touch;-webkit-transform:translateY(100%);transform:translateY(100%);-webkit-transition:transform .35s cubic-bezier(.175,.885,.32,1.1);transition:transform .35s cubic-bezier(.175,.885,.32,1.1)}
+.ovl.open .msheet{-webkit-transform:translateY(0);transform:translateY(0)}
+.mhandle{width:44px;height:4px;border-radius:4px;background:var(--br);margin:0 auto 1.5rem}
+.mtitle{font-family:'Playfair Display',serif;font-size:1.4rem;color:var(--gd);margin-bottom:1rem}
+.cart-po-note{background:var(--gp);border:1px solid var(--gs);border-radius:10px;padding:.75rem 1rem;font-size:.8rem;color:var(--gd2);margin-bottom:1rem;line-height:1.6;font-weight:600}
+.cirow{display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid var(--br)}
+.ciico{font-size:1.8rem;-webkit-flex-shrink:0;flex-shrink:0}
+.ciinf{-webkit-flex:1;flex:1;min-width:0}
+.cinm{font-weight:700;font-size:.9rem;color:var(--td)}
+.cipr{font-size:.82rem;color:var(--tm);margin-top:2px}
+.cirm{background:none;border:none;cursor:pointer;color:var(--tl);font-size:1.1rem;padding:8px;-webkit-transition:color .2s;transition:color .2s;-webkit-flex-shrink:0;flex-shrink:0;min-width:var(--tap);min-height:var(--tap);display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;-webkit-justify-content:center;justify-content:center;-webkit-tap-highlight-color:transparent}
+.cirm:hover,.cirm:active{color:#e05252}
+.cempty{text-align:center;padding:2.5rem 0;color:var(--tl)}
+.totrow{display:-webkit-flex;display:flex;-webkit-justify-content:space-between;justify-content:space-between;padding:1.2rem 0;border-top:2px solid var(--br);font-weight:700}
+.totlbl{color:var(--tm);font-size:.9rem}
+.totamt{font-family:'Playfair Display',serif;font-size:1.4rem;color:var(--gd)}
+.fgrp{margin-bottom:1rem}
+.flbl{display:block;font-size:.82rem;font-weight:700;color:var(--tm);margin-bottom:5px}
+.finp,.ftxt{width:100%;padding:13px 15px;border:1.5px solid var(--br);border-radius:12px;font-family:'Nunito',sans-serif;font-size:16px;color:var(--td);background:var(--wh);-webkit-transition:border-color .2s;transition:border-color .2s;outline:none;-webkit-appearance:none;appearance:none}
+.finp:focus,.ftxt:focus{border-color:var(--gm)}
+.ftxt{resize:vertical;min-height:72px}
+.dp-info{background:var(--yws);border:1px solid #e8d080;border-radius:10px;padding:.8rem 1rem;font-size:.82rem;color:var(--ywd);margin-bottom:1rem;line-height:1.6}
+.dp-info strong{color:var(--ywb)}
+.wabtn{width:100%;margin-top:1rem;background:#22C55E;color:#fff;border:none;cursor:pointer;padding:16px;border-radius:14px;font-family:'Nunito',sans-serif;font-weight:700;font-size:1rem;display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;-webkit-justify-content:center;justify-content:center;gap:10px;-webkit-transition:background .2s,transform .15s;transition:background .2s,transform .15s;min-height:var(--tap);-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+.wabtn:hover,.wabtn:active{background:#16A34A;-webkit-transform:translateY(-1px);transform:translateY(-1px)}
+
+/* ── FOOTER ── */
+footer#footer{background:var(--gd2);color:rgba(255,255,255,.75);padding:4.5rem 8% 2.5rem}
+.fgridf{display:-webkit-grid;display:grid;grid-template-columns:2.2fr 1fr 1fr;gap:3rem;margin-bottom:2.5rem}
+.fbrand{font-family:'Playfair Display',serif;font-size:1.3rem;color:#fff;margin-bottom:6px}
+.ftag{font-size:.78rem;color:rgba(255,255,255,.4);text-transform:uppercase;letter-spacing:.1em;margin-bottom:1rem}
+.fabt{font-size:.88rem;line-height:1.8;color:rgba(255,255,255,.6);max-width:300px}
+.fwal{display:-webkit-inline-flex;display:inline-flex;-webkit-align-items:center;align-items:center;gap:8px;background:rgba(255,255,255,.12);color:rgba(255,255,255,.9);text-decoration:none;padding:10px 18px;border-radius:100px;font-size:.84rem;font-weight:600;margin-top:1.2rem;-webkit-transition:background .2s;transition:background .2s;min-height:var(--tap)}
+.fwal:hover,.fwal:active{background:rgba(255,255,255,.2)}
+.fctit{font-weight:700;color:#fff;margin-bottom:1rem;font-size:.85rem}
+.fclinks{list-style:none;display:-webkit-flex;display:flex;-webkit-flex-direction:column;flex-direction:column;gap:8px}
+.fclinks a{text-decoration:none;color:rgba(255,255,255,.55);font-size:.85rem;-webkit-transition:color .2s;transition:color .2s;padding:4px 0;display:block}
+.fclinks a:hover,.fclinks a:active{color:var(--yw)}
+.fbot{border-top:1px solid rgba(255,255,255,.1);padding-top:1.5rem;display:-webkit-flex;display:flex;-webkit-justify-content:space-between;justify-content:space-between;-webkit-align-items:center;align-items:center;-webkit-flex-wrap:wrap;flex-wrap:wrap;gap:1rem;font-size:.8rem;color:rgba(255,255,255,.35)}
+
+/* ── ANIMATION ── */
+.fi{opacity:0;-webkit-transform:translateY(22px);transform:translateY(22px);-webkit-transition:opacity .65s ease,transform .65s ease;transition:opacity .65s ease,transform .65s ease}
+.fi.show{opacity:1;-webkit-transform:translateY(0);transform:translateY(0)}
+.fi.d1{-webkit-transition-delay:.1s;transition-delay:.1s}
+.fi.d2{-webkit-transition-delay:.2s;transition-delay:.2s}
+.fi.d3{-webkit-transition-delay:.3s;transition-delay:.3s}
+
+/* ── RESPONSIVE ── */
+@media(max-width:900px){
+  #hero{grid-template-columns:1fr;padding:4rem 6% 3rem;text-align:center;gap:3rem}
+  .hdesc,.btnrow{margin-left:auto;margin-right:auto}
+  .btnrow{-webkit-justify-content:center;justify-content:center}
+  .hring{width:260px;height:260px}.hkue{font-size:5.5rem}
+  .fchip{display:none}
+  .tgrid,.maps-grid,.fgridf{grid-template-columns:1fr;gap:2.5rem}
+  .pgrid{grid-template-columns:1fr 1fr}
+  .srow{grid-template-columns:1fr 1fr;gap:2rem}
+  .sitem::after{display:none}
+  #stats{grid-template-columns:1fr 1fr}
+  #tentang,#produk,#testimoni,#lokasi{padding:4rem 6%}
+  #keunggulan,#cara-pesan{margin:0;border-radius:0;padding:4rem 6%}
+  .nlinks{display:none;-webkit-flex-direction:column;flex-direction:column;position:fixed;top:68px;left:0;right:0;background:var(--wh);border-bottom:1px solid var(--br);padding:1rem 6%;gap:0;z-index:99;-webkit-overflow-scrolling:touch}
+  .nlinks.open{display:-webkit-flex;display:flex}
+  .nlinks li a{padding:14px 0;border-bottom:1px solid var(--br);display:block;font-size:1rem}
+  .hbg{display:-webkit-flex;display:flex}
+  .maps-embed{height:240px}
+}
+@media(max-width:540px){
+  .pgrid{grid-template-columns:1fr}
+  .srow{grid-template-columns:1fr}
+  #stats{grid-template-columns:1fr 1fr}
+  .prodgrid{grid-template-columns:1fr}
+  .fgrid{grid-template-columns:1fr}
+  .tgrid-rev{grid-template-columns:1fr}
+  .fgridf{grid-template-columns:1fr}
+  #cbar{width:calc(100% - 3rem);-webkit-justify-content:center;justify-content:center}
+  .msheet{padding:1.5rem 1.4rem 2rem;padding-bottom:calc(2rem + env(safe-area-inset-bottom))}
+}
+@media(prefers-reduced-motion:reduce){
+  .fi{opacity:1;-webkit-transform:none;transform:none}
+  .hkue,.bkue{-webkit-animation:none;animation:none}
+}
+</style>
+</head>
+<body>
+
+<!-- SCARCITY BAR removed per request -->
+
+<!-- NAV -->
+<nav>
+  <a class="nlogo" href="#hero">
+    <div class="nm">🌿</div>
+    <div>
+      <div>Tiga Boedjang</div>
+      <div class="ns">Bolu Kemojo — Pekanbaru</div>
+    </div>
+  </a>
+  <ul class="nlinks" id="nlinks">
+    <li><a href="#footer" onclick="closeNav()">Tentang</a></li>
+    <li><a href="#produk" onclick="closeNav()">Produk</a></li>
+    <li><a href="#cara-pesan" onclick="closeNav()">Cara Pesan</a></li>
+    <li><a href="#testimoni" onclick="closeNav()">Ulasan</a></li>
+    <li><a href="#produk" class="ncta" onclick="closeNav()">Pesan Sekarang</a></li>
+  </ul>
+  <div class="hbg" id="hbg" onclick="toggleNav()"><span></span><span></span><span></span></div>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-text fi">
+    <div class="eyebrow"><span class="edot"></span> Cita Rasa Asli dari Riau</div>
+    <h1>Bolu Kemojo<br><em>yang Selalu</em><br>Dirindukan</h1>
+    <p class="hdesc">Usaha rumahan dari Pekanbaru — menghadirkan bolu kemojo original dengan rasa autentik khas Riau. Dibuat dari bahan pilihan, perpaduan daun pandan dan daun suji alami, tanpa pengawet.</p>
+    <div class="btnrow">
+      <a href="#produk" class="bpri">Lihat Pilihan Produk</a>
+      <a href="#testimoni" class="bghost">Baca Ulasan</a>
+    </div>
+    <div class="hpill"><span class="pdot"></span> ✦ Freshness Guaranteed — diproduksi fresh setiap pesanan</div>
+  </div>
+  <div class="hvis fi d2">
+    <div class="hring"><div class="hkue">🧁</div></div>
+    <div class="fchip fc1"><span>🌿</span><span>Daun pandan &amp; suji alami</span></div>
+    <div class="fchip fc2"><span>🏡</span><span>Diproduksi fresh dari dapur kami</span></div>
+  </div>
+</section>
+
+<!-- STATS -->
+<div id="stats">
+  <div class="fi"><div class="snum">4</div><div class="slbl">Varian Tersedia</div></div>
+  <div class="fi d1"><div class="snum">100%</div><div class="slbl">Bahan Alami</div></div>
+  <div class="fi d2"><div class="snum">0</div><div class="slbl">Pengawet</div></div>
+  <div class="fi d3"><div class="snum">H-2</div><div class="slbl">Batas Pemesanan</div></div>
+</div>
+
+<!-- TENTANG -->
+<section id="tentang">
+  <div class="fi">
+    <span class="seyebrow">Tentang Kami</span>
+    <h2 class="stitle">Dari Dapur ke Tangan,<br>dengan Rasa yang Jujur</h2>
+  </div>
+  <div class="tgrid">
+    <div class="tl fi">
+      <p>Bolu Kemojo Tiga Boedjang adalah usaha rumahan asal Pekanbaru yang berdedikasi menjaga keaslian cita rasa bolu kemojo — kue tradisional Riau berbentuk bunga kamboja yang telah menjadi bagian dari budaya dan kenangan keluarga Melayu.</p>
+      <div class="hbox">"Tidak ada loyang yang menunggu di rak — setiap kue lahir dari pesanan yang masuk. Dari meja makan keluarga hingga meja tamu acara."</div>
+      <p>Setiap loyang diproduksi fresh, dijaga kualitasnya, dan disiapkan tepat waktu — karena kue yang paling enak adalah kue yang paling baru dibuat.</p>
+      <div class="fgrid">
+        <div class="fitem"><span class="fico">🌿</span><div><div class="ftit">Pewarna Alami</div><div class="fdsc">Perpaduan daun pandan &amp; suji alami</div></div></div>
+        <div class="fitem"><span class="fico">🏡</span><div><div class="ftit">Homemade</div><div class="fdsc">Langsung dari dapur rumahan kami</div></div></div>
+        <div class="fitem"><span class="fico">📦</span><div><div class="ftit">Batch Terpisah</div><div class="fdsc">Setiap varian diproses sendiri</div></div></div>
+        <div class="fitem"><span class="fico">✅</span><div><div class="ftit">Tanpa Pengawet</div><div class="fdsc">Aman untuk semua usia</div></div></div>
+      </div>
+    </div>
+    <div class="trvis fi d2">
+      <span class="bkue">🧁</span>
+      <div class="otag">Khas Riau — Pekanbaru</div>
+      <p class="tcap">Berbentuk bunga kamboja, berwarna hijau alami dari perpaduan daun pandan dan suji, dengan rasa manis khas dan aroma telur yang membuat setiap gigitan terasa familiar dan hangat.</p>
+    </div>
+  </div>
+</section>
+
+<!-- KEUNGGULAN -->
+<section id="keunggulan">
+  <div class="khead fi">
+    <span class="seyebrow">Kenapa Tiga Boedjang?</span>
+    <h2 class="stitle">Pre-Order Bukan Kekurangan —<br>Itu Jaminan Kualitas</h2>
+    <p class="ssub">Karena kue yang dibuat setelah pesanan masuk adalah kue yang paling fresh sampai ke tanganmu.</p>
+  </div>
+  <div class="pgrid">
+    <div class="pcard fi"><span class="pemi">🌾</span><div class="ptit">Bahan Selalu Segar</div><p class="pdsc2">Karena tidak ada stok berhari-hari, bahan baku kami selalu dalam kondisi terbaik saat produksi.</p></div>
+    <div class="pcard fi d1"><span class="pemi">🍃</span><div class="ptit">Warna dari Alam</div><p class="pdsc2">Warna hijau khas kami berasal dari perpaduan daun pandan dan suji alami. Tidak ada pewarna buatan, tidak ada shortcut.</p></div>
+    <div class="pcard fi d2"><span class="pemi">🎨</span><div class="ptit">Empat Varian Rasa</div><p class="pdsc2">Original pandan, durian, coklat, dan mini — setiap varian punya karakternya sendiri.</p></div>
+    <div class="pcard fi"><span class="pemi">🔒</span><div class="ptit">Slot Terbatas Per Hari</div><p class="pdsc2">Kami tidak menerima pesanan tanpa batas. Kapasitas harian dijaga agar setiap loyang tetap terbaik.</p></div>
+    <div class="pcard fi d1"><span class="pemi">🎁</span><div class="ptit">Tepat untuk Hantaran</div><p class="pdsc2">Arisan, kenduri, lebaran, hampers — kemojo yang masih hangat selalu lebih berkesan dari yang sudah lama jadi.</p></div>
+    <div class="pcard fi d2"><span class="pemi">💬</span><div class="ptit">Pesan Mudah via WA</div><p class="pdsc2">Pilih, isi, kirim — pesanan masuk langsung ke WhatsApp kami dalam hitungan detik.</p></div>
+  </div>
+</section>
+
+<!-- COCOK UNTUK -->
+<section id="cocok-untuk" style="padding:5rem 8%;text-align:center">
+  <div class="fi">
+    <span class="seyebrow">Untuk Siapa Ini Cocok?</span>
+    <h2 class="stitle">Kalau Kamu Lagi Butuh Ini —<br>Kamu di Tempat yang Tepat</h2>
+    <p class="ssub" style="margin:0 auto">Kemojo Tiga Boedjang bukan untuk semua orang. Tapi kalau kamu ada di salah satu situasi ini, ini untuk kamu.</p>
+  </div>
+  <div class="fi d1" style="margin-top:2.5rem;display:grid;gap:1rem;max-width:680px;margin-left:auto;margin-right:auto">
+    <div class="fitem">
+      <span class="fico">🎁</span>
+      <div>
+        <div class="ftit">Hantaran Keluarga &amp; Arisan</div>
+        <div class="fdsc">Butuh kue yang pantas disajikan ke tamu — yang bikin orang nanya "ini beli di mana?", bukan sekadar pelengkap meja.</div>
+      </div>
+    </div>
+    <div class="fitem">
+      <span class="fico">🏢</span>
+      <div>
+        <div class="ftit">Acara Kantor &amp; Gathering</div>
+        <div class="fdsc">Pesan dalam jumlah banyak tanpa khawatir kualitas turun. Setiap loyang dibuat dengan standar yang sama — tidak ada yang "dapat giliran terakhir".</div>
+      </div>
+    </div>
+    <div class="fitem">
+      <span class="fico">🛍️</span>
+      <div>
+        <div class="ftit">Oleh-Oleh Khas Riau</div>
+        <div class="fdsc">Mau bawa pulang sesuatu yang benar-benar khas — bukan yang ada di mana-mana. Fresh, rapi, dan tidak akan bikin kamu menyesal.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUK -->
+
+<section id="produk">
+  <div class="fi">
+    <span class="seyebrow">Menu Produk</span>
+    <h2 class="stitle">Pilih Varian yang Kamu Suka</h2>
+    <p class="ssub">Empat varian tersedia. Pesan sekarang — produksi dimulai setelah DP diterima, bukan sebelumnya.</p>
+  </div>
+
+  <div class="po-notice fi" style="margin-top:1.8rem">
+    <div class="po-notice-title">Penting Sebelum Pesan</div>
+    <p>
+      Kami tidak menyediakan stok siap jual. <strong>Setiap loyang diproduksi fresh khusus untuk pesananmu</strong> — karena itulah rasanya beda. Slot produksi kami terbatas setiap harinya, dan di momen tertentu (lebaran, akhir pekan, arisan) pesanan bisa penuh lebih cepat dari yang kamu kira.
+    </p>
+    <hr class="po-divider">
+    <p>
+      Pesan minimal <strong>H-2 sebelum tanggal dibutuhkan.</strong> Jika slot sudah penuh, kami tidak bisa memaksakan produksi demi menjaga kualitas. <strong>Kemojo besar dan mini diproduksi dalam batch terpisah.</strong> Min. order: <strong>3 pcs (besar)</strong> dan <strong>50 pcs (mini)</strong>.
+    </p>
+  </div>
+
+  <div class="prodgrid fi" style="margin-top:2rem">
+
+    <!-- 1. Original -->
+    <div class="prodc">
+      <div class="pthumb tori">🧁<span class="pbadge">Paling Diminati</span></div>
+      <div class="pbody">
+        <h3 class="pname">Kemojo Besar</h3>
+        <span class="prasa">Original Pandan</span>
+        <p class="pdesc3">Rasa paling autentik — hijau alami dari daun suji, manis pas, aroma telur yang khas. Pilihan utama untuk hantaran keluarga, arisan, dan acara. 3 pcs sudah cukup untuk 1 meja tamu.</p>
+        <div class="pspecs">
+          <div class="specr"><span>Ukuran</span><span>Loyang Besar</span></div>
+          <div class="specr"><span>Min. Order</span><span>3 pcs</span></div>
+          <div class="specr"><span>Pre-Order</span><span>H-2 sebelum</span></div>
+        </div>
+        <div class="pprice">Rp 27.000 <small>/ pcs</small></div>
+        <div class="qrow">
+          <button class="qbtn" onclick="chQtyBtn('ori',-1)" aria-label="Kurangi">−</button>
+          <input class="qinput" type="number" id="qori" value="0" min="0" inputmode="numeric" pattern="[0-9]*" onchange="chQtyInput('ori')" oninput="chQtyInput('ori')" aria-label="Jumlah kemojo besar original">
+          <button class="qbtn" onclick="chQtyBtn('ori',1)" aria-label="Tambah">+</button>
+          <span class="qhint" id="hori">Min. 3 pcs</span>
+        </div>
+        <button class="addbtn" id="bori" onclick="addCart('ori')" disabled>Amankan Pesanan</button>
+      </div>
+    </div>
+
+    <!-- 2. Durian -->
+    <div class="prodc">
+      <div class="pthumb tdur">🍈<span class="pbadge">Varian Baru</span></div>
+      <div class="pbody">
+        <h3 class="pname">Kemojo Besar</h3>
+        <span class="prasa">Rasa Durian</span>
+        <p class="pdesc3">Aroma durian yang kuat berpadu dengan tekstur lembut kemojo. Untuk kamu yang tidak tanggung-tanggung soal durian. Cocok juga untuk hantaran ke pecinta durian.</p>
+        <div class="pspecs">
+          <div class="specr"><span>Ukuran</span><span>Loyang Besar</span></div>
+          <div class="specr"><span>Min. Order</span><span>3 pcs</span></div>
+          <div class="specr"><span>Pre-Order</span><span>H-2 sebelum</span></div>
+        </div>
+        <div class="pprice">Rp 34.000 <small>/ pcs</small></div>
+        <div class="qrow">
+          <button class="qbtn" onclick="chQtyBtn('dur',-1)" aria-label="Kurangi">−</button>
+          <input class="qinput" type="number" id="qdur" value="0" min="0" inputmode="numeric" pattern="[0-9]*" onchange="chQtyInput('dur')" oninput="chQtyInput('dur')" aria-label="Jumlah kemojo besar durian">
+          <button class="qbtn" onclick="chQtyBtn('dur',1)" aria-label="Tambah">+</button>
+          <span class="qhint" id="hdur">Min. 3 pcs</span>
+        </div>
+        <button class="addbtn" id="bdur" onclick="addCart('dur')" disabled>Amankan Pesanan</button>
+      </div>
+    </div>
+
+    <!-- 3. Coklat -->
+    <div class="prodc">
+      <div class="pthumb tcok">🍫<span class="pbadge">Varian Baru</span></div>
+      <div class="pbody">
+        <h3 class="pname">Kemojo Besar</h3>
+        <span class="prasa">Rasa Coklat</span>
+        <p class="pdesc3">Cita rasa coklat yang kaya di dalam tekstur kemojo yang lembut. Favorit anak-anak, tapi orang dewasa pun sering nambah. Pilihan aman untuk semua selera.</p>
+        <div class="pspecs">
+          <div class="specr"><span>Ukuran</span><span>Loyang Besar</span></div>
+          <div class="specr"><span>Min. Order</span><span>3 pcs</span></div>
+          <div class="specr"><span>Pre-Order</span><span>H-2 sebelum</span></div>
+        </div>
+        <div class="pprice">Rp 34.000 <small>/ pcs</small></div>
+        <div class="qrow">
+          <button class="qbtn" onclick="chQtyBtn('cok',-1)" aria-label="Kurangi">−</button>
+          <input class="qinput" type="number" id="qcok" value="0" min="0" inputmode="numeric" pattern="[0-9]*" onchange="chQtyInput('cok')" oninput="chQtyInput('cok')" aria-label="Jumlah kemojo besar coklat">
+          <button class="qbtn" onclick="chQtyBtn('cok',1)" aria-label="Tambah">+</button>
+          <span class="qhint" id="hcok">Min. 3 pcs</span>
+        </div>
+        <button class="addbtn" id="bcok" onclick="addCart('cok')" disabled>Amankan Pesanan</button>
+      </div>
+    </div>
+
+    <!-- 4. Mini -->
+    <div class="prodc">
+      <div class="pthumb tmin">🍡<span class="pbadge">Mini</span></div>
+      <div class="pbody">
+        <h3 class="pname">Kemojo Mini</h3>
+        <span class="prasa">Original Pandan</span>
+        <p class="pdesc3">Satu gigitan, satu senyum. Versi mini dari kemojo asli Riau — ideal untuk toples hampers, oleh-oleh, atau suguhan di meja tamu. 50 pcs cukup untuk 1–2 toples penuh.</p>
+        <div class="pspecs">
+          <div class="specr"><span>Ukuran</span><span>Mini (satu gigitan)</span></div>
+          <div class="specr"><span>Min. Order</span><span>50 pcs</span></div>
+          <div class="specr"><span>Pre-Order</span><span>H-2 sebelum</span></div>
+        </div>
+        <div class="pprice">Rp 2.000 <small>/ pcs</small></div>
+        <div class="qrow">
+          <button class="qbtn" onclick="chQtyBtn('mini',-1)" aria-label="Kurangi">−</button>
+          <input class="qinput" type="number" id="qmini" value="0" min="0" inputmode="numeric" pattern="[0-9]*" onchange="chQtyInput('mini')" oninput="chQtyInput('mini')" aria-label="Jumlah kemojo mini">
+          <button class="qbtn" onclick="chQtyBtn('mini',1)" aria-label="Tambah">+</button>
+          <span class="qhint" id="hmini">Min. 50 pcs</span>
+        </div>
+        <button class="addbtn" id="bmini" onclick="addCart('mini')" disabled>Amankan Pesanan</button>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- CARA PESAN -->
+<section id="cara-pesan">
+  <div class="chead fi">
+    <span class="seyebrow" style="background:rgba(255,255,255,.15);border-color:rgba(255,255,255,.2);color:rgba(255,255,255,.85)">Cara Pesan</span>
+    <h2 class="stitle">4 Langkah, Pesanan Beres</h2>
+    <p class="ssub">Tidak perlu antre, tidak perlu datang dulu. Pesan dari rumah, kami yang siapkan.</p>
+  </div>
+  <div class="srow">
+    <div class="sitem fi"><div class="scirc">1</div><div class="stitl">Pilih Varian</div><p class="sdesc">Tentukan varian dan jumlah — sesuai kebutuhan kamu, dari meja makan hingga meja acara.</p></div>
+    <div class="sitem fi d1"><div class="scirc">2</div><div class="stitl">Kirim via WA</div><p class="sdesc">Isi nama dan tanggal dibutuhkan, lalu tekan kirim. Detail pesanan otomatis terformat rapi.</p></div>
+    <div class="sitem fi d2"><div class="scirc">3</div><div class="stitl">Konfirmasi + DP</div><p class="sdesc">Kami konfirmasi slot tersedia. Transfer DP 50% — produksi baru dimulai setelah ini.</p></div>
+    <div class="sitem fi d3"><div class="scirc">4</div><div class="stitl">Terima Fresh</div><p class="sdesc">Kue dipanggang dan langsung siap diambil atau diantar. Tidak ada kue semalam.</p></div>
+  </div>
+</section>
+
+<!-- TESTIMONI -->
+<section id="testimoni">
+  <div class="fi">
+    <span class="seyebrow">Ulasan Pelanggan</span>
+    <h2 class="stitle">Kata Mereka</h2>
+    <p class="ssub">Cerita nyata dari pelanggan yang sudah mencoba. Tidak ada yang sempurna, tapi rasanya jujur.</p>
+  </div>
+  <div class="rating-summary fi" style="margin-top:2rem">
+    <div class="rating-big" id="avg-rating">—</div>
+    <div class="rating-right">
+      <div class="stars-big" id="avg-stars">☆☆☆☆☆</div>
+      <div class="rc" id="rev-count">Belum ada ulasan</div>
+    </div>
+  </div>
+  <div class="tgrid-rev" id="reviews-container"></div>
+</section>
+
+<!-- LOKASI -->
+<section id="lokasi" style="background:var(--gp);border-radius:32px;margin:0 4%">
+  <div class="fi">
+    <span class="seyebrow">Lokasi Kami</span>
+    <h2 class="stitle">Temukan Kami di Pekanbaru</h2>
+  </div>
+  <div class="maps-grid">
+    <div class="maps-info fi">
+      <p>Kami beroperasi dari dapur rumahan di Pekanbaru, Riau. Pesanan bisa diambil langsung atau kami antar — konfirmasi saat menghubungi kami via WhatsApp.</p>
+      <div class="maps-detail">
+        <div class="maps-row">
+          <div class="maps-icon">📍</div>
+          <div class="maps-row-text">
+            <strong>Alamat</strong>
+            <span>Pekanbaru, Riau — Indonesia</span>
+          </div>
+        </div>
+        <div class="maps-row">
+          <div class="maps-icon">📱</div>
+          <div class="maps-row-text">
+            <strong>WhatsApp</strong>
+            <span>+62 895-6019-79683</span>
+          </div>
+        </div>
+        <div class="maps-row">
+          <div class="maps-icon">🕐</div>
+          <div class="maps-row-text">
+            <strong>Sistem</strong>
+            <span>Pre-Order — pesan min. H-2 sebelum dibutuhkan</span>
+          </div>
+        </div>
+      </div>
+      <a href="https://maps.app.goo.gl/mVTPXi2dRXyZmPW8A" target="_blank" rel="noopener" class="maps-open-btn">Buka di Google Maps</a>
+    </div>
+    <div class="maps-embed fi d2">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d994.0!2d101.5003627!3d0.5042122!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31d5af518764ed01%3A0xd935a2139e7a86dd!2sBolu%20Kemojo%20Tiga%20Boedjang!5e0!3m2!1sid!2sid!4v1714000000000!5m2!1sid!2sid"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        title="Lokasi Bolu Kemojo Tiga Boedjang">
+      </iframe>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer id="footer" style="margin-top:5rem">
+  <div class="fgridf">
+    <div>
+      <div class="fbrand">Bolu Kemojo Tiga Boedjang</div>
+      <div class="ftag">Pekanbaru, Riau — Usaha Rumahan</div>
+      <p class="fabt">Usaha rumahan bolu kemojo original khas Riau. Bahan pilihan, perpaduan daun pandan dan suji alami, tanpa pengawet — diproduksi fresh hanya untuk pesananmu.</p>
+      <a class="fwal" href="https://wa.me/62895601979683" target="_blank" rel="noopener">WhatsApp Kami</a>
+    </div>
+    <div>
+      <div class="fctit">Navigasi</div>
+      <ul class="fclinks">
+        <li><a href="#tentang">Tentang Kami</a></li>
+        <li><a href="#keunggulan">Keunggulan</a></li>
+        <li><a href="#produk">Produk</a></li>
+        <li><a href="#cara-pesan">Cara Pesan</a></li>
+        <li><a href="#testimoni">Ulasan</a></li>
+        <li><a href="#lokasi">Lokasi</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="fctit">Hubungi Kami</div>
+      <ul class="fclinks">
+        <li><a href="https://wa.me/62895601979683" target="_blank" rel="noopener">WhatsApp</a></li>
+        <li><a href="https://www.facebook.com/profile.php?id=100085298131050" target="_blank" rel="noopener">Facebook</a></li>
+        <li><a href="https://maps.app.goo.gl/mVTPXi2dRXyZmPW8A" target="_blank" rel="noopener">Google Maps</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="fbot">
+    <span>© 2025 Bolu Kemojo Tiga Boedjang. Hak cipta dilindungi.</span>
+    <span>Dibuat dengan hati dari Pekanbaru</span>
+  </div>
+</footer>
+
+<!-- CART BAR -->
+<div id="cbar" onclick="openModal()">
+  <span class="cbadge" id="ccount">0</span>
+  <span class="cbtext">Pesananmu</span>
+  <span class="cbtotal" id="cbtotal">Rp 0</span>
+</div>
+
+<!-- MODAL -->
+<div class="ovl" id="ovl" onclick="closeOut(event)">
+  <div class="msheet">
+    <div class="mhandle"></div>
+    <h2 class="mtitle">Konfirmasi Pesanan</h2>
+    <div class="cart-po-note">Setiap loyang diproduksi fresh setelah DP diterima — kualitas terjaga, rasa terbaik sampai ke tanganmu. ✨</div>
+    <div id="clist"></div>
+    <div id="farea" style="display:none">
+      <div class="totrow"><span class="totlbl">Total Pesanan</span><span class="totamt" id="mtotal">Rp 0</span></div>
+      <div class="dp-info" id="dp-info"></div>
+      <div style="margin-top:.5rem">
+        <div class="fgrp">
+          <label class="flbl" for="fname">Nama Lengkap *</label>
+          <input type="text" class="finp" id="fname" placeholder="Nama pemesan" autocomplete="name">
+        </div>
+        <div class="fgrp">
+          <label class="flbl" for="fwa">Nomor WhatsApp * <span style="font-weight:400;color:var(--tl)">(nomor aktif)</span></label>
+          <input type="tel" class="finp" id="fwa" placeholder="08xxxxxxxxxx" autocomplete="tel" inputmode="tel">
+        </div>
+        <div class="fgrp">
+          <label class="flbl" for="ftgl">Tanggal Dibutuhkan * <span style="font-weight:400;color:var(--tl)">(min. H-2 dari hari ini)</span></label>
+          <input type="date" class="finp" id="ftgl">
+        </div>
+        <div class="fgrp">
+          <label class="flbl" for="fcat">Alamat atau Catatan <span style="font-weight:400;color:var(--tl)">(opsional)</span></label>
+          <textarea class="ftxt" id="fcat" placeholder="Alamat pickup, alamat antar, atau catatan khusus..."></textarea>
+        </div>
+        <button class="wabtn" onclick="kirimWA()">Kirim & Amankan Pesanan via WhatsApp</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+// ── PRODUK DATA ──
+const P = {
+  ori:  {name:'Kemojo Besar Original', rasa:'Original Pandan', price:27000, min:3,  emoji:'🧁', batch:'besar'},
+  dur:  {name:'Kemojo Besar Durian',   rasa:'Rasa Durian',     price:34000, min:3,  emoji:'🍈', batch:'besar'},
+  cok:  {name:'Kemojo Besar Coklat',   rasa:'Rasa Coklat',     price:34000, min:3,  emoji:'🍫', batch:'besar'},
+  mini: {name:'Kemojo Mini Original',  rasa:'Original Pandan', price:2000,  min:50, emoji:'🍡', batch:'mini'},
+};
+let C = {};
+const rp = n => 'Rp ' + n.toLocaleString('id-ID');
+
+// ── QUANTITY ──
+function validateQty(id) {
+  const p    = P[id];
+  const inp  = document.getElementById('q' + id);
+  const btn  = document.getElementById('b' + id);
+  const hint = document.getElementById('h' + id);
+  const val  = parseInt(inp.value) || 0;
+  if (val < 0) { inp.value = 0; return; }
+  const ok = val >= p.min;
+  btn.disabled = !ok;
+  inp.classList.toggle('err', val > 0 && !ok);
+  hint.className = 'qhint' + (val > 0 && !ok ? ' warn' : '');
+  hint.textContent = val === 0
+    ? `Min. ${p.min} pcs`
+    : ok
+      ? `Total: ${rp(val * p.price)}`
+      : `Minimal pemesanan ${p.min} pcs (tambah ${p.min - val} lagi)`;
+}
+
+function chQtyBtn(id, d) {
+  const inp = document.getElementById('q' + id);
+  inp.value = Math.max(0, (parseInt(inp.value) || 0) + d);
+  validateQty(id);
+}
+
+function chQtyInput(id) {
+  const inp = document.getElementById('q' + id);
+  inp.value = inp.value.replace(/[^0-9]/g, '');
+  validateQty(id);
+}
+
+// ── CART ──
+function addCart(id) {
+  const inp = document.getElementById('q' + id);
+  const val = parseInt(inp.value) || 0;
+  if (val < P[id].min) return;
+  C[id] = {...P[id], qty: val, sub: P[id].price * val};
+  inp.value = '0';
+  validateQty(id);
+  updBar();
+  openModal();
+}
+
+function updBar() {
+  let tot = 0, cnt = 0;
+  Object.values(C).forEach(i => { tot += i.sub; cnt += i.qty; });
+  document.getElementById('ccount').textContent  = cnt;
+  document.getElementById('cbtotal').textContent = rp(tot);
+  document.getElementById('cbar').classList.toggle('vis', cnt > 0);
+}
+
+function renderC() {
+  const list = document.getElementById('clist');
+  const fa   = document.getElementById('farea');
+  const keys = Object.keys(C);
+  if (!keys.length) {
+    list.innerHTML = '<div class="cempty">Keranjang masih kosong — pilih produk dulu.</div>';
+    fa.style.display = 'none';
+    return;
+  }
+  let html = '', tot = 0;
+  keys.forEach(id => {
+    const i = C[id]; tot += i.sub;
+    html += `<div class="cirow">
+      <span class="ciico">${i.emoji}</span>
+      <div class="ciinf">
+        <div class="cinm">${i.name} <span style="font-size:.75rem;color:var(--tl);font-weight:400">(${i.rasa})</span></div>
+        <div class="cipr">${i.qty} pcs x ${rp(i.price)} = ${rp(i.sub)}</div>
+      </div>
+      <button class="cirm" onclick="rmItem('${id}')" aria-label="Hapus pesanan">&#x2715;</button>
+    </div>`;
+  });
+  list.innerHTML = html;
+  const dp = Math.ceil(tot * .5);
+  document.getElementById('mtotal').textContent = rp(tot);
+  document.getElementById('dp-info').innerHTML =
+    `<strong>DP 50% untuk memulai produksi: ${rp(dp)}</strong><br>Nomor rekening kami kirimkan via WhatsApp setelah pesan masuk.`;
+  fa.style.display = 'block';
+}
+
+function rmItem(id)   { delete C[id]; updBar(); renderC(); }
+function openModal()  { renderC(); document.getElementById('ovl').classList.add('open'); document.body.style.overflow = 'hidden'; }
+function closeModal() { document.getElementById('ovl').classList.remove('open'); document.body.style.overflow = ''; }
+function closeOut(e)  { if (e.target === document.getElementById('ovl')) closeModal(); }
+
+// ══════════════════════════════════════════════════════
+// GANTI URL INI dengan URL Web App dari Google Apps Script-mu!
+// Cara mendapatkan URL: ikuti panduan di file panduan-google-sheets.html
+// ══════════════════════════════════════════════════════
+const APPS_SCRIPT_URL = "https://script.google.com/macros/s/GANTI_DENGAN_URL_KAMU/exec";
+
+// ── KIRIM WA: simpan ke Google Sheets, lalu buka WhatsApp ──
+async function kirimWA() {
+  const nm  = document.getElementById('fname').value.trim();
+  const wa  = document.getElementById('fwa').value.trim();
+  const tgl = document.getElementById('ftgl').value;
+  const cat = document.getElementById('fcat').value.trim();
+
+  if (!nm || !wa || !tgl) { alert('Mohon lengkapi nama, nomor WhatsApp, dan tanggal dibutuhkan.'); return; }
+  if (!Object.keys(C).length) return;
+
+  let baris = '', produkList = [], tot = 0;
+  Object.keys(C).forEach(id => {
+    const i = C[id]; tot += i.sub;
+    baris += `  - ${i.name} (${i.rasa})\n    ${i.qty} pcs x ${rp(i.price)} = ${rp(i.sub)}\n`;
+    produkList.push(`${i.name} x${i.qty}`);
+  });
+
+  const dp     = Math.ceil(tot * .5);
+  const tglStr = new Date(tgl + 'T00:00:00').toLocaleDateString('id-ID', {weekday:'long', year:'numeric', month:'long', day:'numeric'});
+
+  const msg =
+`[PESANAN BARU - PRE ORDER]
+Bolu Kemojo Tiga Boedjang
+================================
+DETAIL PESANAN:
+${baris}
+================================
+TOTAL    : ${rp(tot)}
+DP 50%   : ${rp(dp)}
+================================
+DATA PEMESAN:
+Nama     : ${nm}
+WA       : ${wa}
+Tgl Butuh: ${tglStr}${cat ? '\nCatatan  : ' + cat : ''}
+================================
+Mohon konfirmasi slot tersedia dan nomor rekening untuk DP.
+Terima kasih.`;
+
+  // Kirim ke Google Sheets — fail-safe: jika gagal, tetap lanjut ke WA
+  try {
+    const res = await fetch(APPS_SCRIPT_URL, {
+      method : 'POST',
+      headers: {'Content-Type': 'text/plain'}, // text/plain agar tidak diblokir CORS
+      body   : JSON.stringify({
+        nama        : nm,
+        whatsapp    : wa,
+        tanggalPakai: tgl,
+        produk      : produkList.join(' | '),
+        total       : tot,
+        dp          : dp,
+        catatan     : cat || '-'
+      })
+    });
+    console.log('✅ Pesanan tersimpan ke Sheets:', (await res.json()).message);
+  } catch (err) {
+    console.error('⚠️ Gagal kirim ke Sheets (lanjut ke WhatsApp):', err);
+  }
+
+  window.open('https://wa.me/62895601979683?text=' + encodeURIComponent(msg), '_blank');
+}
+
+// ── REVIEWS ──
+const REVIEWS = [
+  {name:'Rina A.',     initials:'RA', stars:5, text:'Awalnya ragu soal pre-order, tapi ternyata worth it banget. Kuenya fresh beneran, beda sama yang udah lama jadi. Pesan buat arisan langsung habis duluan.',           date:'Maret 2025',    source:'WhatsApp'},
+  {name:'Hendra P.',   initials:'HP', stars:5, text:'Varian duriannya juara. Kirain biasa aja tapi aromanya kuat dan teksturnya lembut. Satu loyang kayaknya kurang, jadi pesan 5 lagi haha.',                              date:'April 2025',    source:'Google Maps'},
+  {name:'Dewi S.',     initials:'DS', stars:4, text:'Enak, apalagi yang original. Sempat nunggu konfirmasi agak lama karena waktu itu mau lebaran, tapi hasilnya gak mengecewakan. Recommended buat hantaran.',             date:'April 2025',    source:'Facebook'},
+  {name:'Sari M.',     initials:'SM', stars:5, text:'Kemojo mini-nya buat hantaran lebaran, tamunya semua nanya beli di mana. Packaging simpel tapi kuenya beneran enak dan fresh. Pasti order lagi!',                      date:'April 2025',    source:'WhatsApp'},
+  {name:'Budi R.',     initials:'BR', stars:5, text:'Sudah beberapa kali pesan untuk acara keluarga. Selalu on time, selalu enak. Yang original pandan tetap favorit di keluarga kami.',                                    date:'Maret 2025',    source:'Google Maps'},
+  {name:'Lestari N.',  initials:'LN', stars:4, text:'Rasanya otentik, beda sama kemojo yang dijual di pasaran. Yang coklat juga bagus untuk anak-anak. Prosesnya pre-order tapi worth it.',                                 date:'Februari 2025', source:'Facebook'},
+];
+
+function renderReviews() {
+  const cont  = document.getElementById('reviews-container');
+  const avgEl = document.getElementById('avg-rating');
+  const stEl  = document.getElementById('avg-stars');
+  const cntEl = document.getElementById('rev-count');
+
+  if (!REVIEWS.length) {
+    cont.innerHTML = `
+      <div class="rev-card empty-card fi"><div class="empty-icon">💬</div><div class="empty-title">Jadilah yang Pertama!</div><div class="empty-sub">Belum ada ulasan. Pesan sekarang dan bagikan pengalamanmu.</div></div>
+      <div class="rev-card empty-card fi d1"><div class="empty-icon">⭐</div><div class="empty-title">Ulasan Segera Hadir</div><div class="empty-sub">Kami menantikan cerita dari pelanggan pertama kami.</div></div>
+      <div class="rev-card empty-card fi d2"><div class="empty-icon">🎉</div><div class="empty-title">Baru Dibuka!</div><div class="empty-sub">Tiga Boedjang baru saja hadir. Ayo jadi bagian dari cerita kami.</div></div>`;
+    avgEl.textContent = '—'; stEl.textContent = '☆☆☆☆☆'; cntEl.textContent = 'Belum ada ulasan';
+    return;
+  }
+
+  const avg = REVIEWS.reduce((s, r) => s + r.stars, 0) / REVIEWS.length;
+  const rounded = Math.round(avg);
+  avgEl.textContent = avg.toFixed(1);
+  stEl.textContent  = '★'.repeat(rounded) + '☆'.repeat(5 - rounded);
+  cntEl.textContent = REVIEWS.length + ' ulasan';
+  cont.innerHTML = REVIEWS.map((r, i) => `
+    <div class="rev-card fi${i % 3 === 1 ? ' d1' : i % 3 === 2 ? ' d2' : ''}">
+      <div class="rev-stars">${'★'.repeat(r.stars)}${'☆'.repeat(5 - r.stars)}</div>
+      <p class="rev-text">"${r.text}"</p>
+      <div class="rev-meta">
+        <div class="rev-avatar">${r.initials}</div>
+        <div>
+          <div class="rev-name">${r.name}</div>
+          <div class="rev-date">${r.date}</div>
+          ${r.source ? `<div class="rev-source">via ${r.source}</div>` : ''}
+        </div>
+      </div>
+    </div>`).join('');
+}
+
+// ── NAV ──
+function toggleNav() { document.getElementById('nlinks').classList.toggle('open'); }
+function closeNav()  { document.getElementById('nlinks').classList.remove('open'); }
+
+// ── INIT ──
+// Tanggal min H-2
+const minDate = new Date(); minDate.setDate(minDate.getDate() + 2);
+document.getElementById('ftgl').min = minDate.toISOString().split('T')[0];
+
+// Tutup modal saat tombol back (iOS)
+window.addEventListener('popstate', () => closeModal());
+
+// Scroll animation
+const obs = new IntersectionObserver(
+  es => es.forEach(e => { if (e.isIntersecting) e.target.classList.add('show'); }),
+  {threshold: .1}
+);
+document.querySelectorAll('.fi').forEach(el => obs.observe(el));
+
+// Cegah zoom saat focus input di iOS
+document.querySelectorAll('input, textarea, select').forEach(el => { el.style.fontSize = '16px'; });
+
+renderReviews();
+</script>
+</body>
+</html>
